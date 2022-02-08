@@ -1,1 +1,11 @@
-SHIT
+# Calculator Tutorial 
+The calculator is a free app that comes with your Android device, and is used to solve mathematical expressions. You can find it by scrolling down on the home screen
+
+## How to find the price of a Sandwich ($2) and a coffee ($1)
+1. Press the 1 key
+2. Press the + expression key
+3. Press the 2 key
+4. Press the = expression key
+
+
+You should get the sum of the numbers (3) on the upper screen
