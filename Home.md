@@ -8,4 +8,4 @@ The calculator is a free app that comes with your Android device, and is used to
 4. Press the = expression key
 
 
-You should get the sum of the numbers (3) on the upper screen
+The sum (3) will appear on the upper screen
